@@ -1,0 +1,20 @@
+# Binaries and test output
+*.exe
+*.test
+*.out
+coverage.*
+/bin/
+/dist/
+
+# Workspace files
+go.work
+go.work.sum
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
+
+# Local agent settings
+.claude/settings.local.json
+.env
