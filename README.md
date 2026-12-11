@@ -23,7 +23,7 @@ Go packages for building CLIs and services quicker: the Go counterpart to
 go get github.com/rtorcato/go-common@main
 ```
 
-Requires Go 1.27 or later.
+Requires Go 1.26 or later. CI tests the floor (1.26) and the current release (1.27).
 
 ## Package layout
 

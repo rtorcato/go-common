@@ -6,7 +6,7 @@ dependency-light are welcome.
 
 ## Setup
 
-- Go 1.27 or later (the version in `go.mod`).
+- Go 1.26 or later (the floor in `go.mod`; CI tests 1.26 and 1.27).
 - [golangci-lint v2](https://golangci-lint.run/welcome/install/).
 
 ## Checks

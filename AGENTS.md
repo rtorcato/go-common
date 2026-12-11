@@ -16,7 +16,8 @@ CLIs and services. The Go counterpart to js-common. Pre-1.0, no tagged release y
 
 ## Code rules
 
-- Target the Go version in `go.mod`. Use current idioms (generics, `slices`,
+- Target the Go version in `go.mod` (1.26, the oldest supported release); CI
+  tests it and the current release. Don't use APIs newer than the floor. Use current idioms (generics, `slices`,
   `maps`, `iter`, `log/slog`, `errors.Join`) over hand-rolled helpers.
 - Every exported identifier has a doc comment starting with its name; every
   package has a package comment.
