@@ -8,7 +8,10 @@ Only the repository owner closes a milestone or cuts a release.
 
 ## Now: setup
 
-- [ ] [#1](https://github.com/rtorcato/go-common/issues/1) Scaffold the module: tooling, CI, agent files, brand
+- [x] [#1](https://github.com/rtorcato/go-common/issues/1) Scaffold the module: tooling, CI, agent files, brand
+  ([#2](https://github.com/rtorcato/go-common/pull/2), brand in
+  [#3](https://github.com/rtorcato/go-common/pull/3) and
+  [#4](https://github.com/rtorcato/go-common/pull/4))
 
 ## Next
 
