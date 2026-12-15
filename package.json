@@ -1,0 +1,18 @@
+{
+  "name": "go-common-workspace",
+  "private": true,
+  "description": "Workspace root for the docs site in docs/. The Go module itself is unaffected by this file: go.mod and the Go CI jobs do not read it.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rtorcato/go-common.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "packageManager": "pnpm@11.9.0",
+  "scripts": {
+    "docs:dev": "pnpm --filter @rtorcato/go-common-docs dev",
+    "docs:build": "pnpm --filter @rtorcato/go-common-docs build"
+  }
+}

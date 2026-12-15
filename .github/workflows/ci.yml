@@ -105,6 +105,38 @@ jobs:
         with:
           version: v2.16.0
 
+  docs:
+    name: docs build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      # The docs build generates the API pages from the Go doc comments (gomarkdoc).
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version: "1.27.x"
+          check-latest: true
+
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "24"
+
+      - name: install
+        run: pnpm install --frozen-lockfile
+
+      - name: typecheck
+        run: pnpm --filter @rtorcato/go-common-docs typecheck
+
+      - name: build
+        env:
+          # Lifts the unauthenticated GitHub API rate limit for the version/changelog lookups.
+          GITHUB_TOKEN: ${{ github.token }}
+        run: pnpm --filter @rtorcato/go-common-docs build
+
   # The single check branch protection can require for this workflow. Needs every
   # job above and runs even when one fails; skipped jobs count as passed.
   # Layout matches repo-tooling's gate job.
