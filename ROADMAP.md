@@ -13,8 +13,15 @@ Only the repository owner closes a milestone or cuts a release.
   [#3](https://github.com/rtorcato/go-common/pull/3) and
   [#4](https://github.com/rtorcato/go-common/pull/4))
 
-## Next
+## Released
 
-Not decided yet. Which packages go in first, and how the module is tagged and
-published, will be decided by the maintainer. homelab-nut is the first likely
-consumer.
+- [x] [v0.1.0](https://github.com/rtorcato/go-common/releases/tag/v0.1.0) with
+  the `env`, `text` and `file` packages. The API can still change before 1.0.
+
+## On hold
+
+Both wait until an app needs them:
+
+- More `env` additions.
+- A docs site. Reference docs live on
+  [pkg.go.dev](https://pkg.go.dev/github.com/rtorcato/go-common) until then.
