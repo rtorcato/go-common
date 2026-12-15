@@ -34,6 +34,7 @@ what you use.
 | Package | Import | What it does |
 |---|---|---|
 | `env` | `github.com/rtorcato/go-common/env` | Typed environment variables with fallbacks |
+| `text` | `github.com/rtorcato/go-common/text` | Rune-safe `Truncate`, `Printable` (strip control runes), `Plural` |
 
 ```go
 import "github.com/rtorcato/go-common/env"
