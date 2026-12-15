@@ -74,7 +74,7 @@ func FuzzTruncate(f *testing.F) {
 		if !utf8.ValidString(got) {
 			t.Fatalf("Truncate(%q, %d) = %q, which is not valid UTF-8", s, max, got)
 		}
-		if n := utf8.RuneCountInString(got); n > max && !(max <= 0 && n == 0) {
+		if n := utf8.RuneCountInString(got); max > 0 && n > max {
 			t.Fatalf("Truncate(%q, %d) = %q has %d runes, want at most %d", s, max, got, n, max)
 		}
 		if max <= 0 && got != "" {
