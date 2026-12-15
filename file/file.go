@@ -21,6 +21,9 @@ import (
 // perm is applied exactly with chmod, so the process umask does not affect it.
 // On Windows only the read-only bit is honoured, as with [os.Chmod].
 //
+// The parent directory is not fsynced, so after a power loss right after the
+// rename the new file can still be lost.
+//
 // If path is a symlink, the rename replaces the link itself and leaves its
 // target alone. The parent directory must already exist; a missing one returns
 // an error for which errors.Is(err, fs.ErrNotExist) is true.

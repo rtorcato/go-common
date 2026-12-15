@@ -17,14 +17,17 @@ Go packages for building CLIs and services quicker: the Go counterpart to
 **Docs:** [docs.torcato.dev/go-common](https://docs.torcato.dev/go-common/) ·
 [pkg.go.dev](https://pkg.go.dev/github.com/rtorcato/go-common)
 
-> **Early days.** The module is pre-1.0 and has no tagged release yet. The API
-> can change between commits. See [ROADMAP.md](ROADMAP.md).
+> **Early days.** [v0.1.0](https://github.com/rtorcato/go-common/releases/tag/v0.1.0)
+> is out. The module is pre-1.0, so the API can still change before 1.0. See
+> [ROADMAP.md](ROADMAP.md).
 
 ## Install
 
 ```bash
-go get github.com/rtorcato/go-common@main
+go get github.com/rtorcato/go-common@latest
 ```
+
+Reference docs for every package: <https://pkg.go.dev/github.com/rtorcato/go-common>.
 
 Requires Go 1.26 or later. CI tests the floor (1.26) and the current release (1.27), plus macOS and Windows on 1.27.
 

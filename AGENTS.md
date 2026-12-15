@@ -1,7 +1,7 @@
 # go-common
 
 Go module `github.com/rtorcato/go-common`: small, focused packages for building
-CLIs and services. The Go counterpart to js-common. Pre-1.0, no tagged release yet.
+CLIs and services. The Go counterpart to js-common. Pre-1.0 (v0.1.0 is tagged; the API can still change).
 
 ## Layout
 
