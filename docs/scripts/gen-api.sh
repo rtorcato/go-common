@@ -1,9 +1,10 @@
 #!/usr/bin/env bash
 # Regenerate docs/docs/api/<package>.md from the Go doc comments with gomarkdoc.
 #
-# Run from anywhere: `pnpm --filter @rtorcato/go-common-docs gen:api`. The output is
-# committed, so the docs deploy needs no Go toolchain, and CI re-runs this script
-# and fails on a diff so the pages never go stale (see .github/workflows/docs.yml).
+# Run from anywhere: `pnpm --filter @rtorcato/go-common-docs gen:api`. It also runs
+# at the start of every docs build and `start` (see docs/package.json), so the pages
+# always match the source. The output is gitignored, not committed: the deploy and
+# the `docs` CI job both generate it, which needs a Go toolchain on the runner.
 #
 # gomarkdoc runs via `go run pkg@version`, which resolves outside the module:
 # go.mod and go.sum are not touched. Keep GOMARKDOC in step with Dependabot's
