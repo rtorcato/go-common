@@ -142,7 +142,7 @@ jobs:
   # Layout matches repo-tooling's gate job.
   ci:
     runs-on: ubuntu-latest
-    needs: [test, test-os, lint]
+    needs: [test, test-os, lint, docs]
     if: always()
     permissions: {}
     steps:
