@@ -23,7 +23,7 @@ Go packages for building CLIs and services quicker: the Go counterpart to
 go get github.com/rtorcato/go-common@main
 ```
 
-Requires Go 1.26 or later. CI tests the floor (1.26) and the current release (1.27).
+Requires Go 1.26 or later. CI tests the floor (1.26) and the current release (1.27), plus macOS and Windows on 1.27.
 
 ## Package layout
 
@@ -35,6 +35,7 @@ what you use.
 |---|---|---|
 | `env` | `github.com/rtorcato/go-common/env` | Typed environment variables with fallbacks |
 | `text` | `github.com/rtorcato/go-common/text` | Rune-safe `Truncate`, `Printable` (strip control runes), `Plural` |
+| `file` | `github.com/rtorcato/go-common/file` | `WriteAtomic` crash-safe writes, `ExpandHome` for `~` paths |
 
 ```go
 import "github.com/rtorcato/go-common/env"
