@@ -1,0 +1,84 @@
+---
+title: go-common
+description: Go packages for building CLIs and services quicker. One package per concern, standard library first.
+slug: /
+sidebar_position: 0
+---
+
+import SitePills from '@site/src/components/SitePills'
+import FeatureGrid, { FeatureCard } from '@rtorcato/shared-docs/components/FeatureGrid'
+import NextSteps from '@rtorcato/shared-docs/components/NextSteps'
+
+# go-common
+
+Go packages for building CLIs and services quicker: the Go counterpart to
+[js-common](https://docs.torcato.dev/js-common/). One package per concern, with no
+root package to import by accident.
+
+<SitePills />
+
+<FeatureGrid>
+  <FeatureCard icon="package" title="One package per concern">
+    Import `go-common/env` on its own. There is no root package, so you pull in only what you use.
+  </FeatureCard>
+  <FeatureCard icon="layers" title="Standard library first">
+    A third-party dependency needs a reason in the PR. Today there are none.
+  </FeatureCard>
+  <FeatureCard icon="shield" title="No init() side effects">
+    No global state you cannot override, and nothing runs at import time.
+  </FeatureCard>
+  <FeatureCard icon="check" title="Runnable examples">
+    Every package ships table tests and `Example` functions that run in CI.
+  </FeatureCard>
+</FeatureGrid>
+
+:::info Pre-1.0
+The API can change between minor versions until 1.0. See the [roadmap](https://github.com/rtorcato/go-common/blob/main/ROADMAP.md) for what is planned.
+:::
+
+## Install
+
+```bash title="go get"
+go get github.com/rtorcato/go-common/env@latest
+```
+
+```go title="go.mod"
+require github.com/rtorcato/go-common v0.1.0
+```
+
+Requires Go 1.26 or later. CI tests 1.26 and 1.27.
+
+## Quick example
+
+```go title="main.go"
+package main
+
+import (
+	"fmt"
+
+	"github.com/rtorcato/go-common/env"
+)
+
+func main() {
+	addr := env.String("ADDR", ":8080")
+	debug := env.Bool("DEBUG", false)
+	fmt.Println(addr, debug)
+}
+```
+
+## Packages
+
+| Package | What it does |
+|---|---|
+| [`env`](./api/env.md) | Typed environment variables with fallbacks |
+| [`text`](./api/text.md) | Rune-safe `Truncate`, `Printable` (strip control runes), `Plural` |
+| [`file`](./api/file.md) | `WriteAtomic` crash-safe writes, `ExpandHome` for `~` paths |
+
+## Next steps
+
+<NextSteps
+  items={[
+    { to: '/api', title: 'API reference', description: 'Every package, with examples.', icon: 'code' },
+    { to: 'https://pkg.go.dev/github.com/rtorcato/go-common', title: 'pkg.go.dev', description: 'The same reference on the Go package index.', icon: 'book' },
+  ]}
+/>

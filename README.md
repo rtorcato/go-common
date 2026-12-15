@@ -14,6 +14,9 @@
 Go packages for building CLIs and services quicker: the Go counterpart to
 [js-common](https://github.com/rtorcato/js-common).
 
+**Docs:** [docs.torcato.dev/go-common](https://docs.torcato.dev/go-common/) ·
+[pkg.go.dev](https://pkg.go.dev/github.com/rtorcato/go-common)
+
 > **Early days.** [v0.1.0](https://github.com/rtorcato/go-common/releases/tag/v0.1.0)
 > is out. The module is pre-1.0, so the API can still change before 1.0. See
 > [ROADMAP.md](ROADMAP.md).

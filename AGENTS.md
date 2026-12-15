@@ -11,6 +11,11 @@ CLIs and services. The Go counterpart to js-common. Pre-1.0 (v0.1.0 is tagged; t
   path (`env.String`, not `env.EnvString`).
 - Code shared between packages but not part of the public API goes in
   `internal/`.
+- `docs/` is the Docusaurus docs site (https://docs.torcato.dev/go-common/), the
+  only Node project; `go.mod` and the Go CI jobs ignore it. API pages are
+  generated from doc comments on every docs build (`pnpm --filter
+  @rtorcato/go-common-docs build`), so don't hand-edit `docs/docs/api/` except
+  `index.md`.
 - Standard library first. Adding a third-party dependency needs a stated reason
   in the PR body; keep `go.sum` small.
 
