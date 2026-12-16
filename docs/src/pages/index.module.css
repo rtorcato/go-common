@@ -251,3 +251,9 @@
 		width: 100%;
 	}
 }
+
+/* vsLight's number green is 4.24:1 on this surface. !important beats Prism's inline colour. */
+:global([data-theme="light"]) .codePanel :global(.token.number) {
+	/* biome-ignore lint/complexity/noImportantStyles: see above */
+	color: #077a4f !important;
+}
