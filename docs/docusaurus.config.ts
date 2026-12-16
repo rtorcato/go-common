@@ -154,7 +154,7 @@ const config = async (): Promise<Config> => {
 					height: 26,
 				},
 				items: [
-					{ to: '/', position: 'left', label: 'Docs', activeBaseRegex: '^/go-common/?$' },
+					{ to: '/docs', position: 'left', label: 'Docs' },
 					{ to: '/api', position: 'left', label: 'API' },
 					{ to: '/changelog', position: 'left', label: 'Changelog' },
 					{
@@ -172,7 +172,7 @@ const config = async (): Promise<Config> => {
 					{
 						title: 'Docs',
 						items: [
-							{ label: 'Installation', to: '/#install' },
+							{ label: 'Installation', to: '/docs#install' },
 							{ label: 'API reference', to: '/api' },
 							{ label: 'Changelog', to: '/changelog' },
 						],
