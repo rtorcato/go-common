@@ -151,4 +151,8 @@ jobs:
           RESULTS: ${{ join(needs.*.result, ' ') }}
         run: |
           echo "$RESULTS"
-          [[ " $RESULTS " != *" failure "* && " $RESULTS " != *" cancelled "* ]]
+          # Allow-list: anything but success or skipped (failure, cancelled,
+          # abandoned, a job that never got a runner) fails the gate.
+          for result in $RESULTS; do
+            [[ $result == success || $result == skipped ]] || exit 1
+          done
